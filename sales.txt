@@ -1,0 +1,7 @@
+apple,blue,10
+banana,green,20
+grape,purple,15
+Apple,Blue,100
+orange,green,30
+banana,GREEN,25
+pear,blue,12
