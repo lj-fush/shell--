@@ -26,7 +26,7 @@ case "$1" in
         ;;
     *)
         echo "无效参数：$1" >&2
-        echo "用法：$0 start|stop|restart|status" >&2
+        echo "用法是：$0 start|stop|restart|status" >&2
         exit 2
         ;;
 esac
